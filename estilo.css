@@ -1,0 +1,184 @@
+body {
+    background-color: rgb(10, 10, 10);
+}
+
+
+.menu { 
+    position: sticky;
+    display: flex;
+    align-items: center;
+    top: 0;
+    background-color: rgb(20, 20, 20);
+}
+
+.menu nav {
+    display: flex;
+    margin-left: 600px;
+    gap: 50px;
+}
+
+.menu nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.logo {
+    width: 150px;
+    height: auto;
+    border-radius: 50%;
+}
+
+
+
+h1 {
+    color: aliceblue;
+}
+
+
+h2 {
+    color: darksalmon;
+}
+
+
+h3 {
+    color: rgb(231, 222, 219);
+}
+
+
+img {
+    width: 700px;
+    height: 550px;
+}
+
+.Profissionais {
+      display: flex ;
+      flex-direction: row;
+      gap: 20px;
+
+}
+
+
+.eu  img{
+    width: 400px;
+    height: 400px;
+    border: 2px solid #ccc;
+    flex-direction: row;
+    padding: 10px;
+    background-color: aliceblue;
+    border-radius: 8px;
+    display: flex;
+    box-shadow: 0 4px 8px rgba(0,0,0,0,1);
+}
+
+
+
+
+.cerrote img {
+    width: 450px;
+    height: 400px;
+    border: 2px solid #ccc;
+    flex-direction: row;
+    padding: 10px;
+    background-color: aliceblue;
+    border-radius: 8px;
+    display: flex;
+    box-shadow: 0 4px 8px rgba(0,0,0,0,1);
+}
+
+
+.vesley img {
+     width: 450px;
+    height: 400px;
+    border: 2px solid #ccc;
+    flex-direction: row;
+    padding: 10px;
+    background-color: aliceblue;
+    border-radius: 8px;
+    display: flex;
+    box-shadow: 0 4px 8px rgba(0,0,0,0,1);
+
+}
+
+ li {
+    color: darksalmon;
+ }
+
+
+ label strong {
+     color: darksalmon;
+
+ }
+
+ label {
+    color: white
+ }
+
+
+ .telefone {
+    color: darksalmon;
+ }
+
+
+ .whatsapp {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    
+}
+
+
+a img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+   
+
+}
+ 
+ footer {
+    color: white
+ }
+
+
+ #login,
+ #cadastro {
+    color:darksalmon ;
+    width: 1300px;
+    padding: 30px;
+    border-radius:10 px;
+    text-align: center;
+}
+
+#login {
+    text-align: center;
+}
+
+
+
+#cadastro {
+    display: none;
+    text-align: center;
+}
+
+
+#login input {
+    width: 300px;
+     }
+
+
+
+#cadastro input {
+    width: 300px;
+}
+
+
+
+
+
+
+ button {
+    width: 10%;
+    cursor: pointer;
+ }
+
+
